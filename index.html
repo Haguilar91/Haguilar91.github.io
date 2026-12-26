@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hector Aguilar Herdocia</title>
+<meta name="claude:search" content="Personal developer website for a MySQL and MariaDB engineer and Ruby on Rails developer. It opens with a database terminal showing a query over recent projects, then lists core skills, open-source work on GNOME, Linux audio, Android launchers and disc archiving, an earlier-career timeline and contact links. Deep teal and coral portfolio, also called a dev portfolio or résumé site.">
+<meta name="description" content="Hector Aguilar Herdocia: MySQL/MariaDB engineer, Ruby on Rails developer and Linux tinkerer from San Pedro Sula, Honduras.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--deep:#00313d;--deep2:#003f4e;--coral:#ff7a59;--sea:#7fd6dc;
+--bg:light-dark(#ffffff,#071a20);--ink:light-dark(#0d1f24,#e8f3f4);--mute:light-dark(#4b5f64,#9db4b8);
+--zone:light-dark(#eaf6f7,#0c252c);--line:light-dark(#d4e4e6,#1b3a42);--link:light-dark(#00687c,#7fd6dc)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:16px}
+h3{font-size:20px;line-height:1.2}
+a{color:var(--link)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:4px}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{font-size:17px;max-width:65ch;color:var(--mute)}
+
+/* nav + hero */
+header{background:var(--deep);color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;max-width:1240px;margin:0 auto;padding:18px max(5vw,16px) 0}
+nav b{font-family:"Space Grotesk",sans-serif;font-size:18px}
+nav div{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav a{color:#cfe9ec;text-decoration:none;padding:10px 0}
+nav a:hover{color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,4vw,56px);align-items:center;max-width:1240px;margin:0 auto;padding:clamp(36px,6vw,80px) max(5vw,16px) clamp(48px,7vw,96px)}
+.hero h1{font-size:clamp(38px,5.4vw,58px);color:#fff}
+.hero p{color:#cfe9ec;font-size:18px;max-width:34ch;margin:18px 0 26px}
+.hero .where{font-size:15px;color:var(--sea);margin:0 0 6px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:8px;font-weight:600;text-decoration:none;background:var(--coral);color:#1a0d08}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid #3f7682}
+.btn:hover{filter:brightness(1.06)}
+
+/* terminal picture */
+.term{background:#001f27;border-radius:14px;box-shadow:0 30px 60px -20px #000a,0 0 0 1px #0e4a58;overflow:hidden;font:13.5px/1.55 "JetBrains Mono",ui-monospace,monospace;color:#cfe9ec}
+.term .bar{display:flex;gap:8px;align-items:center;padding:12px 14px;background:#002a35;color:#7ea9b0}
+.term .bar i{width:12px;height:12px;border-radius:50%;background:#ff5f57}
+.term .bar i:nth-child(2){background:#febc2e}.term .bar i:nth-child(3){background:#28c840}
+.term .bar span{margin-left:8px;font-size:13px}
+.term pre{margin:0;padding:18px 18px 22px;overflow-x:auto;white-space:pre}
+.p{color:var(--sea)}.k{color:var(--coral)}.s{color:#ffd9a8}.d{color:#6f969d}
+.cur{display:inline-block;width:8px;height:1.1em;vertical-align:-3px;background:var(--sea);animation:b 1.1s steps(1) infinite}
+@keyframes b{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.cur{animation:none}html{scroll-behavior:auto}}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.focus{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:26px;padding:0;list-style:none}
+.focus li{background:var(--zone);border-radius:10px;padding:16px}
+.focus b{display:block;font-family:"Space Grotesk",sans-serif;font-size:17px;margin-bottom:4px}
+.focus span{font-size:15px;color:var(--mute)}
+.stats{display:flex;flex-wrap:wrap;gap:12px 36px;margin:4px 0 26px}
+.stats div{font-size:14px;color:var(--mute)}
+.stats b{display:block;font:700 40px/1 "Space Grotesk",sans-serif;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 26px}
+.chips span{font-size:15px;padding:6px 12px;border-radius:99px;background:var(--zone);border:1px solid var(--line)}
+.chips.core span{background:var(--deep);color:#fff;border-color:var(--deep);font-weight:600}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+
+/* projects */
+#projects{background:var(--zone)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px;margin-top:30px}
+.card{background:var(--bg);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:10px;border:1px solid var(--line)}
+.card.lead{grid-column:span 2;background:var(--deep);color:#e6f4f5;border-color:var(--deep)}
+.card.lead p{color:#cfe9ec}.card.lead a{color:var(--sea)}.card.lead .tags span{background:#0b4b59;color:#dff3f5}
+.card p{margin:0;color:var(--mute);font-size:15.5px;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:13px;padding:3px 9px;border-radius:99px;background:var(--zone);color:var(--ink)}
+.card a{font-weight:600;font-size:15px;text-decoration:none}
+.card a:hover{text-decoration:underline}
+.links{display:flex;flex-wrap:wrap;gap:4px 18px}
+@media(max-width:760px){.card.lead{grid-column:auto}}
+
+/* timeline */
+.tl{list-style:none;padding:0;margin:34px 0 0;display:grid;gap:0}
+.tl li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:20px;padding:20px 0;border-top:1px solid var(--line)}
+.tl time{font:600 17px "Space Grotesk",sans-serif;color:var(--coral)}
+.tl p{margin:6px 0 0;color:var(--mute);max-width:70ch}
+
+/* footer */
+footer{background:var(--deep);color:#cfe9ec}
+footer h2{color:#fff}
+footer .row{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:end}
+footer .small{font-size:14px;color:#7ea9b0;margin-top:40px}
+footer .addr{font-family:"JetBrains Mono",monospace;font-size:14px;color:var(--sea)}
+
+@media(max-width:860px){.hero,.about{grid-template-columns:minmax(0,1fr)}.hero p{max-width:none}}
+@media(max-width:520px){.focus{grid-template-columns:minmax(0,1fr)}.tl li{grid-template-columns:minmax(0,1fr);gap:4px}.term{font-size:12px}}
+</style>
+</head>
+<body>
+
+<header>
+  <nav aria-label="Main">
+    <b>Hector Aguilar</b>
+    <div><a href="#work">Work</a><a href="#projects">Projects</a><a href="#earlier">Earlier</a><a href="#contact">Contact</a></div>
+  </nav>
+  <div class="hero">
+    <div>
+      <p class="where">San Pedro Sula, Honduras</p>
+      <h1>Hector Aguilar Herdocia</h1>
+      <p>MySQL and MariaDB engineer. Ruby on Rails developer. I also build small, sharp tools for the Linux desktop.</p>
+      <div class="cta">
+        <a class="btn" href="https://github.com/Haguilar91">GitHub profile</a>
+        <a class="btn ghost" href="#projects">See projects</a>
+      </div>
+    </div>
+    <div class="term" role="img" aria-label="A MariaDB terminal listing five recent projects: gnome-dock-drop, OpenRipper, retroframe-launcher, SettingsPlus and ortizan-c7-linux-fix">
+      <div class="bar"><i></i><i></i><i></i><span>mariadb — hector@portfolio</span></div>
+<pre><span class="p">MariaDB [portfolio]&gt;</span> <span class="k">SELECT</span> name, stack, year
+    -&gt; <span class="k">FROM</span> projects
+    -&gt; <span class="k">WHERE</span> owner = <span class="s">'Haguilar91'</span>
+    -&gt; <span class="k">ORDER BY</span> updated_at <span class="k">DESC LIMIT</span> 5;
+<span class="d">+----------------------+------------------+------+</span>
+<span class="d">|</span> name                 <span class="d">|</span> stack            <span class="d">|</span> year <span class="d">|</span>
+<span class="d">+----------------------+------------------+------+</span>
+<span class="d">|</span> ortizan-c7-linux-fix <span class="d">|</span> PipeWire, Shell  <span class="d">|</span> 2026 <span class="d">|</span>
+<span class="d">|</span> retroframe-launcher  <span class="d">|</span> Android, Java    <span class="d">|</span> 2026 <span class="d">|</span>
+<span class="d">|</span> OpenRipper           <span class="d">|</span> Python, web GUI  <span class="d">|</span> 2026 <span class="d">|</span>
+<span class="d">|</span> gnome-dock-drop      <span class="d">|</span> GNOME Shell, JS  <span class="d">|</span> 2026 <span class="d">|</span>
+<span class="d">|</span> gnome-cd-mode        <span class="d">|</span> GNOME Shell, JS  <span class="d">|</span> 2026 <span class="d">|</span>
+<span class="d">+----------------------+------------------+------+</span>
+5 rows in set (0.001 sec)
+
+<span class="p">MariaDB [portfolio]&gt;</span> <span class="cur"></span></pre>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="band" id="work">
+  <div class="wrap about">
+    <div>
+      <h2>Databases first, then everything around them</h2>
+      <p class="lede">My day job is MySQL and MariaDB engineering. Before that I was sysadmin and developer at TodoLegal, and owner and lead developer of Chunch.es. I like the full path from schema to server to the app people actually touch.</p>
+      <ul class="focus">
+        <li><b>MySQL and MariaDB</b><span>Schema design, query tuning, migrations and keeping production databases healthy.</span></li>
+        <li><b>Ruby on Rails</b><span>Full-stack apps with Devise, Action Cable, Tailwind and Avo admin panels.</span></li>
+        <li><b>Linux and ops</b><span>Nginx, Passenger, Docker Compose and deploy scripts for Rails on PostgreSQL and MySQL.</span></li>
+        <li><b>Desktop tools</b><span>GNOME Shell extensions, GTK apps, PipeWire fixes and Android launchers.</span></li>
+      </ul>
+    </div>
+    <div>
+      <div class="stats">
+        <div><b>2011</b>on GitHub since</div>
+        <div><b>66</b>public repos</div>
+        <div><b>20</b>public gists</div>
+      </div>
+      <h3>Core skills</h3>
+      <div class="chips core"><span>MySQL</span><span>MariaDB</span><span>SQL</span><span>Ruby on Rails</span><span>Linux</span><span>Shell</span><span>Nginx</span><span>Docker</span></div>
+      <h3>Shipped with AI pair-programming</h3>
+      <div class="chips"><span>GNOME Shell (JavaScript)</span><span>Python and GTK</span><span>Android (Java)</span><span>C#</span></div>
+      <p class="note">Built with Claude Code: I design, test on real hardware and ship; the AI helps me write code in these languages.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="projects">
+  <div class="wrap">
+    <h2>Recent projects</h2>
+    <p class="lede">A busy 2026 of open-source tools, mostly for the Linux desktop and gaming handhelds, all built and shipped with Claude Code as a pair.</p>
+    <div class="grid" id="grid">
+    <article class="card lead">
+      <h3>gnome-dock-drop</h3>
+      <p>macOS-style drag and drop for the GNOME dock: drop files on app icons and the Trash, drag icons out to unpin, and an ArcMenu button. Works on GNOME 49 to 51 under Wayland, packaged for Arch.</p>
+      <div class="tags"><span>GNOME Shell</span><span>JavaScript</span><span>GTK4</span><span>Wayland</span></div>
+      <div><a href="https://github.com/Haguilar91/gnome-dock-drop">View on GitHub →</a></div>
+    </article>
+    <article class="card">
+      <h3>OpenRipper</h3>
+      <p>Disc archiver for macOS: audio CD to FLAC (HDCD-aware), PS1/PS2/PS3 to BIN/CUE or ISO with names and cover art, DVD and Blu-ray to MP4. Local web GUI.</p>
+      <div class="tags"><span>Python</span><span>macOS</span><span>FLAC</span></div>
+      <div><a href="https://github.com/Haguilar91/OpenRipper">View on GitHub →</a></div>
+    </article>
+    <article class="card">
+      <h3>RetroFrame</h3>
+      <p>A calm Android home launcher for gaming handhelds, with its own website and downloads.</p>
+      <div class="tags"><span>Android</span><span>Java</span></div>
+      <div class="links"><a href="https://retroframe.hectoraguilar.dev/">Website →</a><a href="https://github.com/Haguilar91/retroframe">View on GitHub →</a><a href="https://github.com/Haguilar91/retroframe-launcher">Launcher source →</a></div>
+    </article>
+    <article class="card">
+      <h3>SettingsPlus</h3>
+      <p>The GNOME settings that Settings and Tweaks leave out, bringing GNOME closer to KDE Plasma. GPL-3.0, GNOME 46+.</p>
+      <div class="tags"><span>Python</span><span>GTK</span><span>GNOME</span></div>
+      <div><a href="https://github.com/Haguilar91/SettingsPlus">View on GitHub →</a></div>
+    </article>
+    <article class="card">
+      <h3>gnome-cd-mode</h3>
+      <p>GNOME Shell extension that autoplays or asks on audio CD insert, with a built-in FLAC ripper using MusicBrainz and HDCD detection.</p>
+      <div class="tags"><span>GNOME Shell</span><span>JavaScript</span><span>MusicBrainz</span></div>
+      <div><a href="https://github.com/Haguilar91/gnome-cd-mode">View on GitHub →</a></div>
+    </article>
+    <article class="card">
+      <h3>ortizan-c7-linux-fix</h3>
+      <p>Fixes silent audio on the Ortizan C7 (SZONE C7) USB DAC under PipeWire and WirePlumber, with a matching EasyEffects EQ preset.</p>
+      <div class="tags"><span>PipeWire</span><span>WirePlumber</span><span>Shell</span></div>
+      <div><a href="https://github.com/Haguilar91/ortizan-c7-linux-fix">View on GitHub →</a></div>
+    </article>
+    <article class="card">
+      <h3>CleanFrameAmazonFire</h3>
+      <p>A clean launcher for Fire TV, tested on a Firestick 4K Max.</p>
+      <div class="tags"><span>Android</span><span>Java</span><span>Fire TV</span></div>
+      <div><a href="https://github.com/Haguilar91/CleanFrameAmazonFire">View on GitHub →</a></div>
+    </article>
+    <article class="card">
+      <h3>Boutique hotel site</h3>
+      <p>Production-ready one-page hotel site in Rails and Tailwind, with Avo CRM to manage rooms, services, branding and content.</p>
+      <div class="tags"><span>Rails</span><span>Tailwind</span><span>Avo</span></div>
+      <div><a href="https://github.com/Haguilar91/BasicOnePageHotelSiteWithCRMRails">View on GitHub →</a></div>
+    </article>
+    <article class="card">
+      <h3>OpenCleaner</h3>
+      <p>Disk cleaning app for Windows, macOS, CachyOS and Android.</p>
+      <div class="tags"><span>C#</span><span>Cross-platform</span></div>
+      <div class="links"><a href="https://opencleaner.hectoraguilar.dev/">Website →</a><a href="https://github.com/Haguilar91/OpenCleaner">View on GitHub →</a></div>
+    </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="earlier">
+  <div class="wrap">
+    <h2>Earlier work</h2>
+    <p class="lede">Rails apps for Honduran startups, nonprofits and emergencies, plus the scripts that kept them running.</p>
+    <ol class="tl" id="tl">
+    <li><time>Now</time><div><h3>MySQL and MariaDB engineer</h3><p>Database engineering for MySQL and MariaDB, alongside Rails and Linux side projects.</p></div></li>
+    <li><time>2021–2023</time><div><h3>Sysadmin and developer, TodoLegal</h3><p>Ran and developed the TodoLegal Rails platform. Wrote DeployTL-Script to deploy Rails apps on PostgreSQL with Passenger and Nginx, and added two-factor auth with Devise. <a href="https://github.com/Haguilar91/DeployTL-Script">Repo →</a></p></div></li>
+    <li><time>2020</time><div><h3>rescatehn</h3><p>A Rails app to collect and organise rescue requests in Honduras. <a href="https://github.com/Haguilar91/rescatehn">Repo →</a></p></div></li>
+    <li><time>2019–2021</time><div><h3>hablame.app</h3><p>A platform for psychologists to see patients online, built in Rails. <a href="https://github.com/Haguilar91/hablame.app">Repo →</a></p></div></li>
+    <li><time>2019</time><div><h3>Owner and lead developer, Chunch.es</h3><p>Built the chunches.market marketplace with realtime chat on Action Cable, Devise and Mailboxer. <a href="https://github.com/Haguilar91/chunches.market">Repo →</a></p></div></li>
+    </ol>
+  </div>
+</section>
+</main>
+
+<footer class="band" id="contact">
+  <div class="wrap">
+    <div class="row">
+      <div>
+        <h2>Let's talk databases</h2>
+        <p>Open to MySQL and MariaDB work, Rails projects and Linux tooling.</p>
+        <p class="addr">hector@chunch.es</p>
+      </div>
+      <div class="cta">
+        <a class="btn" href="mailto:hector@chunch.es">Email me</a>
+        <a class="btn ghost" href="https://github.com/Haguilar91">github.com/Haguilar91</a>
+        <a class="btn ghost" href="https://chunch.es">chunch.es</a>
+      </div>
+    </div>
+    <p class="small">© 2026 Hector Aguilar Herdocia · San Pedro Sula, Honduras</p>
+  </div>
+</footer>
+
+</body>
+</html>
